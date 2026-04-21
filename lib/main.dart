@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/theme/app_theme.dart';
-import 'features/dashboard/presentation/splash_screen.dart';
+كمنتكمنimport 'features/dashboard/presentation/dashboard_screen.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -28,7 +28,7 @@ class ProductScannerApp extends StatelessWidget {
         Locale('en', 'US'),
       ],
       locale: const Locale('ar', 'SA'),
-      home: const SplashScreen(),
+      home: const DashboardScreen(),
     );
   }
 }
